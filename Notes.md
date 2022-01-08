@@ -1,4 +1,4 @@
 Building docker image with builder args:
 ```
-docker build --builder-arg $(cat .env) -t maxrchung/maxrchung-rails .
+docker build --build-arg $(cat .env | grep SECRET_KEY_BASE) -t maxrchung/maxrchung-rails .
 ```
