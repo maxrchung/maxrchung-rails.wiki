@@ -1,4 +1,4 @@
 Building docker image with builder args:
 ```
-docker build --builder-args $(cat .env) -t maxrchung/maxrchung-rails .
+docker build --builder-arg $(cat .env) -t maxrchung/maxrchung-rails .
 ```
